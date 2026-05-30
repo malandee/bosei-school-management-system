@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AppProvider, useApp } from './context/AppContext';
 import { RoleQuickSwitch } from './components/RoleQuickSwitch';
 import { Navbar } from './components/Navbar';
@@ -129,6 +130,7 @@ export const App: React.FC = () => {
   return (
     <AppProvider>
       <AppContent />
+      <SpeedInsights />
     </AppProvider>
   );
 };
