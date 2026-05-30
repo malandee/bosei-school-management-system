@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AppProvider, useApp } from './context/AppContext';
 import { RoleQuickSwitch } from './components/RoleQuickSwitch';
 import { Navbar } from './components/Navbar';
@@ -129,6 +130,7 @@ export const App: React.FC = () => {
   return (
     <AppProvider>
       <AppContent />
+      <Analytics />
     </AppProvider>
   );
 };
